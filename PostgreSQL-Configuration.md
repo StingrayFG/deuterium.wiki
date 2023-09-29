@@ -48,6 +48,14 @@ Find the postgres image's id. Use it to bash into the container:
 ```
 docker exec -it CONTAINER_ID bash
 ```
+Change user:
+```
+su - postgres
+```
+Create the database:
+```
+createdb "deuterium-db"
+```
 
 
 
