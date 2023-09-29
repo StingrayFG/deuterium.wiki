@@ -1,3 +1,5 @@
+**You do not need to configure nginx to run the app in the development environment.**
+
 # Creating .env files
 ## deuterium-ui 
 Create a .env file in the ./deuterium-ui directory
