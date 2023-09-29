@@ -36,6 +36,10 @@ DATABASE_URL=postgresql://user:password@localhost:5432/deuterium-db # Connection
 PORT=4000 # Port the backend is going to run on
 ```
 
+### psql
+Set up psql according to https://github.com/StingrayFG/deuterium/wiki/PostgreSQL-configuration
+
+
 ## Production environment
 
 
