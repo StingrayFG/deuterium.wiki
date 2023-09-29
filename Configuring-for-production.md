@@ -60,11 +60,11 @@ docker build -t nginx-image .
 
 # Starting on a VPS
 
-**If you are setting up the app on a vps, see first.**
+**If you are setting up the app on a vps, see this first: https://github.com/StingrayFG/deuterium/wiki/Setting-up-with-docker-on-a-VPS.**
 
 # Setting up with docker
 
-Create the docker-compose.yml file in the project root and paste the following inside:
+Create the docker-compose.yml file in the project root or your home folder and paste the following inside:
 
 ```
 services:
@@ -74,7 +74,7 @@ services:
     restart: always
     volumes:
       - ./nginx-logs:/var/log/nginx
-      # - /etc/letsencrypt:/etc/letsencrypt:ro - UNCOMMENT THIS IF YOU ARE USING CERTBOT
+      # - /etc/letsencrypt:/etc/letsencrypt:ro - UNCOMMENT THIS ONLY IF YOU ARE USING CERTBOT
     depends_on:
       - deuterium
       - deuterium-ui
@@ -118,9 +118,9 @@ services:
     volumes:
       - ./postgres-data:/var/lib/postgresql/data
     environment:
-      - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=
-      - POSTGRES_DB=deuterium-db
+      - POSTGRES_USER=USER
+      - POSTGRES_PASSWORD=PASSWORD
+      - POSTGRES_DB=DATABASE_NAME
     ports:
       - 5433:5432 
     networks:
@@ -131,7 +131,7 @@ networks:
     driver: bridge
 ```
 
-Now, start the app:
+Now you are ready to start the app:
 ```
 docker compose up
 ```
