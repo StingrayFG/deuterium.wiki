@@ -19,9 +19,9 @@ docker push DOCKER_ACCOUNT_NAME/deuterium:deuterium-image
 docker push DOCKER_ACCOUNT_NAME/deuterium:nginx-image
 ```
 
-# Setting up on your VPS
+# Setting up on a VPS
 ##
-First, install docker engine on your vps. See https://docs.docker.com/engine/install/.
+First, install docker engine on your VPS. See https://docs.docker.com/engine/install/.
 
 Now, pull the official postgres image:
 ```
