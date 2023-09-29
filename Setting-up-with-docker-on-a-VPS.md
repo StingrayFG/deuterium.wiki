@@ -1,0 +1,38 @@
+# Getting started
+
+First, register in Docker and make sure you can use docker hub: https://hub.docker.com/.
+
+Create the new repository called deuterium.
+
+# Pushing packages
+
+First, tag all four packages with 'docker tag'
+```
+docker tag deuterium-ui-image:latest DOCKER_ACCOUNT_NAME/deuterium:deuterium-ui-image
+docker tag deuterium-image:latest DOCKER_ACCOUNT_NAME/deuterium:deuterium-image
+docker tag nginx-image:latest DOCKER_ACCOUNT_NAME/deuterium:nginx-image
+```
+And push them using 'docker push'
+```
+docker push DOCKER_ACCOUNT_NAME/deuterium:deuterium-ui-image
+docker push DOCKER_ACCOUNT_NAME/deuterium:deuterium-image
+docker push DOCKER_ACCOUNT_NAME/deuterium:nginx-image
+```
+
+# Setting up on your VPS
+
+First, install docker engine on your vps. See https://docs.docker.com/engine/install/.
+
+Now, pull the official postgres image:
+```
+docker pull postgres
+```
+
+Next, pull the images you pushed:
+```
+docker pull DOCKER_ACCOUNT_NAME/deuterium:deuterium-ui-image
+docker pull DOCKER_ACCOUNT_NAME/deuterium:deuterium-image
+docker pull DOCKER_ACCOUNT_NAME/deuterium:nginx-image
+```
+
+After that, create the docker-compose.yml file and proceed.
