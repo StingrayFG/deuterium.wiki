@@ -13,6 +13,8 @@ git clone https://github.com/StingrayFG/deuterium.git
 git clone https://github.com/StingrayFG/deuterium-ui.git 
 ```
 
+If you need to run the app in the development environment first, see https://github.com/StingrayFG/deuterium/wiki/Running-in-the-development-environment.
+
 # Setting up images
 
 ## Pulling images
