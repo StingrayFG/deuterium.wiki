@@ -2,7 +2,7 @@ In this article we are going to create the database to store data about the uplo
 
 There is no need in creating tables manually, they will be automatically created by prisma. 
 
-# Creating a local database
+# Creating the local database
 ## Linux
 Make sure that postgres service is running using
 ```
@@ -18,7 +18,7 @@ su - postgres
 ```
 Log in using the connection string:
 ```
-psql postgresql://user:password@localhost:5432 
+psql postgresql://USER:PASSWORD@URL
 ```
 Create the database:
 ```
@@ -32,11 +32,21 @@ cd 'C:\Program Files\PostgreSQL\15\bin\'
 ```
 Log in using the connection string:
 ```
-.\psql postgresql://user:password@localhost:5432 
+.\psql postgresql://USER:PASSWORD@URL/
 ```
 Create the database:
 ```
 create database "deuterium-db";
+```
+
+# Creating the database inside a docker container
+Get the list of local docker images:
+```
+docker images
+```
+Find the postgres image's id. Use it to bash into the container:
+```
+docker exec -it CONTAINER_ID bash
 ```
 
 
