@@ -27,7 +27,7 @@ NEXT_PUBLIC_DOMAIN=http://localhost:3000 # Used for the links generation.
 ## deuterium-ui 
 Create a .env file in the ./deuterium-ui directory
 ```
-DATABASE_URL=postgresql://USER:PASSWORD@URL/DATABASE_NAME # Connection string. Replace values with the ones you use.
+DATABASE_URL=postgresql://USER:PASSWORD@URL/DATABASE_NAME # Connection string.
 PORT=4000 # Port the backend is going to run on.
 ```
 
