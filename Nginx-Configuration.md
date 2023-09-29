@@ -143,8 +143,9 @@ http {
     }
   }
 }
+```
 
-# Building the custom image
+# Building the image
 
 cd into the nginx folder in the project root. 
 
