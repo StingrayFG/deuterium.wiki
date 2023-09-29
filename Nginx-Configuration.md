@@ -1,7 +1,7 @@
 In this article, we are going to build the custom nginx image to simplify the deployment.
 
 # Getting started
-Create a new folder in the project root, then create two new files: Dockerfile and nginx.conf.
+Create a new folder called nginx in the project root, then create two new files: Dockerfile and nginx.conf.
 
 **Remember to specify the server_name value in the nginx.conf.**
 
@@ -143,4 +143,12 @@ http {
     }
   }
 }
+
+# Building the custom image
+
+cd into the nginx folder in the project root. 
+
+Run the following to build the docker image:
+```
+docker build -t nginx-image .
 ```
