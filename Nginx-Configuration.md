@@ -5,7 +5,7 @@ Create a new folder in the project root, then create two new files: Dockerfile a
 
 **Remember to specify the server_name value in the nginx.conf.**
 
-# Setting up with selfsigned certificates
+# Setting up with self-signed certificates
 Paste the following into respective files:
 ### Dockerfile:
 ```
@@ -34,7 +34,7 @@ http {
     client_max_body_size 8M;
 
     listen 443 ssl;
-    server_name yourdomain.com;
+    server_name DOMAIN_NAME;
     keepalive_timeout 60;
 
     ssl_certificate     nginx-selfsigned.crt;
@@ -88,7 +88,6 @@ EXPOSE 443/tcp
 ```
 
 ### nginx.conf
-Specify the server_name you are going to use.
 ```
 events {
     worker_connections 1024;
@@ -105,7 +104,7 @@ http {
 
     listen [::]:443 ssl ipv6only=on;
     listen 443 ssl;
-    server_name yourdomain.com;
+    server_name DOMAIN_NAME;
 
     ssl_certificate /etc/letsencrypt/live/h2cloud.space/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/h2cloud.space/privkey.pem;
