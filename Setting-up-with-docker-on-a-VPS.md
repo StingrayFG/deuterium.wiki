@@ -20,7 +20,7 @@ docker push DOCKER_ACCOUNT_NAME/deuterium:nginx-image
 ```
 
 # Setting up on your VPS
-
+##
 First, install docker engine on your vps. See https://docs.docker.com/engine/install/.
 
 Now, pull the official postgres image:
@@ -36,3 +36,5 @@ docker pull DOCKER_ACCOUNT_NAME/deuterium:nginx-image
 ```
 
 After that, create the docker-compose.yml file and proceed.
+
+##
