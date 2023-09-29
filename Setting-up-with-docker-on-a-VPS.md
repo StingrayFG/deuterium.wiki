@@ -35,6 +35,6 @@ docker pull DOCKER_ACCOUNT_NAME/deuterium:deuterium-image
 docker pull DOCKER_ACCOUNT_NAME/deuterium:nginx-image
 ```
 
-After that, create the docker-compose.yml file and proceed.
+Now you can return back to https://github.com/StingrayFG/deuterium/wiki/Configuring-for-production#setting-up-with-docker.
 
 ##
