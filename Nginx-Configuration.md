@@ -3,7 +3,7 @@ In this article, we are going to build the custom nginx image to simplify the de
 # Getting started
 Create a new folder in the project root, then create two new files: Dockerfile and nginx.conf.
 
-Remember need to specify the server_name value.
+**Remember to specify the server_name value in the nginx.conf.**
 
 # Setting up with selfsigned certificates
 Paste the following into respective files:
