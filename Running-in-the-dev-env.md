@@ -1,4 +1,19 @@
+# Getting started
+
 **You do not need to configure nginx to run the app in the development environment.**
+
+Create the project root folder and cd to it:
+```
+cd ~
+mkdir deuterium-proj
+cd ./deuterium-proj
+```
+
+Clone repositories:
+``` 
+git clone https://github.com/StingrayFG/deuterium.git
+git clone https://github.com/StingrayFG/deuterium-ui.git 
+```
 
 # Creating .env files
 ## deuterium-ui 
@@ -16,5 +31,22 @@ DATABASE_URL=postgresql://USER:PASSWORD@URL/DATABASE_NAME # Connection string. R
 PORT=4000 # Port the backend is going to run on.
 ```
 
-# PostgreSQL
+# Setting up the database
+
 Set up the local PostgreSQL database according to https://github.com/StingrayFG/deuterium/wiki/PostgreSQL-configuration#creating-a-local-database.
+
+# Running the app
+
+Now, cd into the deuterium directory and run the following:
+``` 
+npx prisma db-push
+npm start
+```
+
+Next, cd into the deuterium-ui directory and run:
+``` 
+npm run dev
+```
+
+Now it is working!
+The application will be available at the http://localhost:NEXT_PUBLIC_PORT (the port you specified in the .env file)
