@@ -143,13 +143,3 @@ http {
     }
   }
 }
-```
-
-# Building the image
-
-cd into the nginx folder in the project root. 
-
-Run the following to build the docker image:
-```
-docker build -t nginx-image .
-```
