@@ -2,7 +2,7 @@ In this, article we are going to create the database to store data about the upl
 
 We only need to create the database manually, tables will be automatically created by prisma. 
 
-# Creating the local database
+# Creating the local database for the dev env
 ## Linux
 Make sure that postgres service is running using
 ```
