@@ -1,6 +1,6 @@
-In this article we are going to create the database to store data about the uploaded files. 
+In this, article we are going to create the database to store data about the uploaded files. 
 
-There is no need in creating tables manually, they will be automatically created by prisma. 
+We only need to create the database manually, tables will be automatically created by prisma. 
 
 # Creating the local database
 ## Linux
