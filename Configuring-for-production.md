@@ -105,7 +105,7 @@ services:
       - ./uploads-data:/app/uploads
     environment:
       - PORT=4000
-      - DATABASE_URL=postgresql://postgres:313412098@postgresql/deuterium-db
+      - DATABASE_URL=URL
     depends_on:
       - postgresql
     ports:
