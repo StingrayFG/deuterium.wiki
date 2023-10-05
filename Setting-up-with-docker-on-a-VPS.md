@@ -1,6 +1,6 @@
 # Getting started
 
-Before proceeding, make sure you have built all 3 of the required images. If you do not have them, see https://github.com/StingrayFG/deuterium/wiki/Configuring-for-production
+Before proceeding, make sure you have built all 3 of the required images. If you do not have them, see https://github.com/StingrayFG/deuterium/wiki/Configuring-for-production-environment
 
 First, register in Docker and make sure you can use docker hub: https://hub.docker.com/.
 
